@@ -1,0 +1,61 @@
+{
+  "sensors": {
+    "E-A": {
+      "area": "EAST",
+      "recorder": "CAP-1"
+    },
+    "E-B": {
+      "area": "EAST",
+      "recorder": "CAP-2"
+    },
+    "E-C": {
+      "area": "EAST",
+      "recorder": "CAP-5"
+    },
+    "W-A": {
+      "area": "WEST",
+      "recorder": "CAP-3"
+    },
+    "W-B": {
+      "area": "WEST",
+      "recorder": "CAP-4"
+    }
+  },
+  "injectors": {
+    "INJECT-A": {
+      "scope": "group",
+      "groups": [
+        [
+          "E-A",
+          "E-B"
+        ]
+      ],
+      "couplings": {
+        "E-A": [
+          "W-A"
+        ]
+      },
+      "recordsStopLevel": false
+    },
+    "INJECT-B": {
+      "scope": "channel",
+      "groups": [
+        [
+          "W-B"
+        ]
+      ],
+      "couplings": {},
+      "recordsStopLevel": true
+    }
+  },
+  "rules": {
+    "minPerArea": 1,
+    "quietRms": 2.0,
+    "naturalElevatedRms": 4.0,
+    "responseGainRange": [
+      0.85,
+      1.15
+    ],
+    "minimumMs": 2500
+  }
+}
